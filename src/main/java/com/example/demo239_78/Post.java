@@ -11,6 +11,9 @@ public class Post {
     public Date createdAt;
     public Date updatedAt;
 
+    public Post() {
+    }
+
     public Post(String title, int price, String author, String message) {
         this.title = title;
         this.price = price;

@@ -1,0 +1,16 @@
+1)POST /posts → создать новое объявление
+      curl -X POST localhost:8080/posts -H "Content-Type: application/json" -d "{ \"title\": \"metel\", \"price\": \"240\", \"author\": \"vladimir\", \"messege\": \"horosaya_kniga\"}"
+2)GET /posts → список всех объявлений (по умолчанию новые сверху)
+      curl -X GET localhost:8080/posts
+3)GET /posts/{id} → получить одно объявление по id
+       curl -X GET localhost:8080/posts/2
+4)PUT /posts/{id} → обновить объявление по id
+       curl -X PUT localhost:8080/posts/2 -H "Content-Type: application/json" -d "{ \"title\": \"metel\", \"price\": \"240\", \"author\": \"vladimir\", \"messege\": \"horosaya_kniga\"}"
+5)DELETE /posts/{id} → удалить объявление
+        curl -X DELETE localhost:8080/posts/2
+6)DELETE /posts → удалить все объявления сразу
+        curl -X DELETE localhost:8080/posts
+7)GET /posts/count → вернуть количество объявлений (просто число или {"count": 42})
+        curl -X GET localhost:8080/posts/count
+8)GET /posts/author/{author} → все объявления конкретного автора
+        curl -X GET localhost:8080/posts/author/vladimir
